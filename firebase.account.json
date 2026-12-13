@@ -1,0 +1,6 @@
+{
+  "firestore": {
+    "rules": "firestore.account.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
